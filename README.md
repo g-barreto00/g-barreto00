@@ -1,7 +1,7 @@
 <h1 align="center">Gabriel Batista Barreto 👋</h1>
 
 <p align="center">
-  Backend developer · Python · Java · Machine Learning
+  Backend developer · Python · Machine Learning
 </p>
 
 <p align="center">
@@ -15,8 +15,6 @@
 ## Tecnologias & ferramentas
 
 ![Python](https://img.shields.io/badge/Python-4A6FA5?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-4A6FA5?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-4A6FA5?style=flat-square&logo=springboot&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-4A6FA5?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-4A6FA5?style=flat-square&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4A6FA5?style=flat-square&logo=opencv&logoColor=white)
